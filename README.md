@@ -22,8 +22,7 @@ llama-server -m SmolVLM2-500M-Video-Instruct-Q8_0.gguf --mmproj mmproj-SmolVLM2-
 | `SmolVLM2-500M-Video-Instruct-Q8_0.gguf` | the model, 8-bit (Q8_0) | 437 MB |
 | `mmproj-SmolVLM2-500M-Video-Instruct-Q8_0.gguf` | lets it read screenshots | 109 MB |
 
-> [!IMPORTANT]
-> This is a very small model. Expect wrong clicks, give it short, single tasks in English, and watch what it does. Do not use it for anything you cannot undo.
+<img src="assets/important.svg" width="830" alt="Important. This is a very small model. Expect wrong clicks, give it short, single tasks in English, and watch what it does. Do not use it for anything you cannot undo.">
 
 ## Speed
 
